@@ -242,6 +242,9 @@
     { file: 'photos/p10.jpg', alt: '노란 턱받이를 한 윤우' }
   ];
 
+  // 가장 최근 영상이 맨 위(메인)에 오도록 거꾸로 놓는다. 목록 끝에 새 영상을 추가하면 된다.
+  videos.reverse();
+
   const player = document.getElementById('player');
   const vlist = document.getElementById('vlist');
   const now = document.getElementById('now');
